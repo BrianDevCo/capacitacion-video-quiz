@@ -200,6 +200,76 @@ npm start          # Iniciar backend en producción
 npm test           # Ejecutar tests (cuando se implementen)
 ```
 
+## 💰 Costos Operativos
+
+### 📊 Resumen de Costos Mensuales
+
+#### **Escenario 1: Uso Básico (Recomendado para empezar)**
+```
+SendGrid (100 emails/día): $0/mes
+Vercel (Frontend hosting): $0/mes  
+Render (Backend hosting): $0/mes
+Dominio personalizado: $0/mes (URLs gratuitas)
+TOTAL: $0/mes
+```
+
+#### **Escenario 2: Uso Moderado (100-1000 usuarios/mes)**
+```
+SendGrid (1,000 emails/día): $14.95/mes
+Vercel (Frontend hosting): $0/mes
+Render (Backend hosting): $7/mes
+Dominio personalizado: $1/mes
+TOTAL: ~$23/mes
+```
+
+#### **Escenario 3: Uso Intensivo (1000+ usuarios/mes)**
+```
+SendGrid (10,000 emails/día): $89.95/mes
+Vercel (Frontend hosting): $20/mes
+Render (Backend hosting): $25/mes
+Dominio personalizado: $1/mes
+TOTAL: ~$136/mes
+```
+
+### 🎯 Servicios Utilizados
+
+#### **SendGrid (Sistema de Emails)**
+- **Plan Gratuito**: 100 emails/día (suficiente para capacitaciones pequeñas)
+- **Plan Essentials**: $14.95/mes (50,000 emails)
+- **Plan Pro**: $89.95/mes (100,000 emails)
+
+#### **Vercel (Frontend Hosting)**
+- **Plan Gratuito**: Ilimitado para proyectos personales
+- **Plan Pro**: $20/mes (para proyectos comerciales)
+
+#### **Render (Backend Hosting)**
+- **Plan Gratuito**: 750 horas/mes (suficiente para uso normal)
+- **Plan Starter**: $7/mes (uso comercial)
+
+### 💡 Recomendaciones de Costos
+
+#### **Para Capacitaciones Pequeñas (1-50 personas/mes)**
+- **Costo**: $0/mes
+- **Servicios**: Planes gratuitos
+- **Funcionalidades**: Completas
+
+#### **Para Capacitaciones Medianas (50-500 personas/mes)**
+- **Costo**: ~$23/mes
+- **Servicios**: SendGrid Essentials + Render Starter
+- **Funcionalidades**: Completas + Dominio personalizado
+
+#### **Para Capacitaciones Grandes (500+ personas/mes)**
+- **Costo**: ~$136/mes
+- **Servicios**: Todos los planes pagos
+- **Funcionalidades**: Completas + Analytics + Soporte
+
+### 🔄 Escalabilidad
+
+El sistema está diseñado para **escalar según el uso**:
+- **Empezar gratis**: Sin compromisos
+- **Pagar solo si creces**: Escalabilidad automática
+- **Sin costos ocultos**: Transparencia total
+
 ## 📞 Soporte
 
 Para dudas o problemas:
